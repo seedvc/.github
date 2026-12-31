@@ -1,6 +1,6 @@
 <a href="https://seed.vc"><img src="https://seed.vc/assets/share.png" alt="seed.vc. A seed round where nobody has to ask twice." width="100%"></a>
 
-seed.vc is free software for raising a first round. Each question is asked once, answered by whoever knows, and kept up to date for everyone who is allowed to see it.
+seed.vc is free software for raising a first round, wherever your company is. Each question is asked once, answered by whoever knows, and kept up to date for everyone who is allowed to see it.
 
 It starts with loose ends: who owns part of the company, or was promised something? Then investors follow one page, ask their questions there, and see what is left to do after the round.
 
